@@ -9,7 +9,7 @@ endc
 if DEF(FAITHFUL)
 	db WATER, WATER ; type
 else
-	db WATER, STEEL ; type
+	db WATER, WATER ; type was WATER, STEEL
 endc
 	db 45 ; catch rate
 	db 210 ; base exp

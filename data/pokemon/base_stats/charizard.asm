@@ -9,7 +9,7 @@ endc
 if DEF(FAITHFUL)
 	db FIRE, FLYING ; type
 else
-	db FIRE, DRAGON ; type
+	db FIRE, FLYING ; type was FIRE, DRAGON
 endc
 	db 45 ; catch rate
 	db 209 ; base exp
@@ -19,7 +19,7 @@ endc
 if DEF(FAITHFUL)
 	abilities_for CHARIZARD, BLAZE, SOLAR_POWER, DROUGHT
 else
-	abilities_for CHARIZARD, BLAZE, SOLAR_POWER, TOUGH_CLAWS
+	abilities_for CHARIZARD, BLAZE, SOLAR_POWER, DROUGHT ; was TOUGH_CLAWS
 endc
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_MONSTER, EGG_DRAGON ; egg groups
