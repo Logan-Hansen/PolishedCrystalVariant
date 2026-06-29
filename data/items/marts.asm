@@ -157,6 +157,8 @@ Celadon5FMart1:
 	db CALCIUM
 	db ZINC
 	db HP_UP
+	db ABILITY_CAP ;added
+	db ABILITYPATCH ;added
 	db -1
 
 Goldenrod5FTMMart:
